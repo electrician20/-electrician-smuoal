@@ -1,0 +1,17 @@
+# D1: שום סוד, גיבוי, לוג או מידע מקומי לא עולה ל-Vercel
+**/node_modules
+**/.env
+**/.env.*
+!**/.env.example
+server/storage
+server/backups
+server/logs
+**/*.dump
+**/*.pem
+**/*.key
+**/credentials*.json
+client/dist
+autostart
+start.bat
+dev.js
+.claude

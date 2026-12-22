@@ -1,0 +1,18 @@
+node_modules
+.env
+.env.*
+!.env.example
+server/storage/*
+!server/storage/.gitkeep
+server/backups
+server/logs
+*.dump
+*.pem
+client/dist
+.vercel
+
+.vercel
+.env*
+
+# seed מוצפן לענן (נוצר זמנית, לא ל-git)
+server/seed/
